@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "BOX LOCKS AI",
+    "slug": "box-locks-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.theghost123.boxlocksai",
+      "supportsTablet": false
+    }
+  }
+}
